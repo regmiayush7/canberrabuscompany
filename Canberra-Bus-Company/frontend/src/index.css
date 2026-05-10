@@ -1,0 +1,44 @@
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #1f2933;
+    background: #f7f9fb;
+}
+
+a {
+    color: #1665d8;
+}
+
+button {
+    padding: 10px 14px;
+    border: 0;
+    border-radius: 4px;
+    color: #ffffff;
+    background: #1665d8;
+    cursor: pointer;
+}
+
+input,
+select {
+    padding: 10px;
+    border: 1px solid #b8c0cc;
+    border-radius: 4px;
+}
+
+.home,
+.driver-dashboard,
+.dashboard-content {
+    padding: 24px;
+}
+
+.sidebar {
+    display: flex;
+    gap: 12px;
+    padding: 16px 24px;
+    background: #ffffff;
+    border-bottom: 1px solid #d7dde5;
+}
+
+.app-header h1 {
+    margin-top: 0;
+}
